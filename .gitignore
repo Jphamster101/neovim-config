@@ -1,0 +1,19 @@
+# Vim/Neovim runtime & swap files
+*.swp
+*.swo
+*.swn
+*~
+
+# Spell files downloaded by nvim
+spell/
+
+# Local/machine-specific overrides (not meant to be shared)
+*.local
+lua/**/local.lua
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
